@@ -57,15 +57,19 @@
           "shares": 2493,
           "cost": 100111.3,
           "source": "official"
-        }
-      ],
-      "pending": [
+        },
         {
           "code": "2385",
           "name": "群光",
-          "signalDate": "2026-11-27"
+          "signalDate": "2026-11-27",
+          "buyDate": "2026-11-30",
+          "buyPrice": 99,
+          "shares": 1010,
+          "cost": 100132,
+          "source": "realtime"
         }
       ],
+      "pending": [],
       "closed": [
         {
           "code": "2324",
@@ -1153,16 +1157,16 @@
     }
   ],
   "openEvents": {
-    "date": "2026-11-26",
+    "date": "2026-11-30",
     "events": [
       {
-        "book": "mid",
+        "book": "short",
         "type": "buy",
-        "code": "1210",
-        "name": "大成",
-        "price": 52,
-        "shares": 1923,
-        "date": "2026-11-26"
+        "code": "2385",
+        "name": "群光",
+        "price": 99,
+        "shares": 1010,
+        "date": "2026-11-30"
       }
     ]
   }
