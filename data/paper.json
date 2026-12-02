@@ -1,6 +1,6 @@
 {
   "startDate": "2026-10-21",
-  "lastDate": "2026-11-30",
+  "lastDate": "2026-12-02",
   "benchmark": {
     "code": "0050",
     "startClose": 108.15
@@ -57,25 +57,9 @@
           "shares": 2493,
           "cost": 100111.3,
           "source": "official"
-        },
-        {
-          "code": "2385",
-          "name": "群光",
-          "signalDate": "2026-11-27",
-          "buyDate": "2026-11-30",
-          "buyPrice": 99,
-          "shares": 1010,
-          "cost": 100132,
-          "source": "official"
         }
       ],
-      "pending": [
-        {
-          "code": "1808",
-          "name": "潤隆",
-          "signalDate": "2026-11-30"
-        }
-      ],
+      "pending": [],
       "closed": [
         {
           "code": "2324",
@@ -807,6 +791,40 @@
           "pnlPct": 8.89,
           "reason": "停利",
           "heldDays": 4
+        },
+        {
+          "code": "1808",
+          "name": "潤隆",
+          "signalDate": "2026-11-30",
+          "buyDate": "2026-12-01",
+          "buyPrice": 38.3,
+          "shares": 2610,
+          "cost": 100104.99999999999,
+          "source": "official",
+          "sellDate": "2026-12-01",
+          "sellPrice": 41.85,
+          "proceeds": 108746.5,
+          "pnl": 8641.500000000015,
+          "pnlPct": 8.63,
+          "reason": "停利",
+          "heldDays": 0
+        },
+        {
+          "code": "2385",
+          "name": "群光",
+          "signalDate": "2026-11-27",
+          "buyDate": "2026-11-30",
+          "buyPrice": 99,
+          "shares": 1010,
+          "cost": 100132,
+          "source": "official",
+          "sellDate": "2026-12-02",
+          "sellPrice": 93.1,
+          "proceeds": 93616,
+          "pnl": -6516,
+          "pnlPct": -6.51,
+          "reason": "停損",
+          "heldDays": 2
         }
       ]
     },
@@ -1007,11 +1025,30 @@
     {
       "book": "short",
       "type": "buy",
+      "code": "1808",
+      "name": "潤隆",
+      "price": 38.3,
+      "shares": 2610,
+      "date": "2026-12-01"
+    },
+    {
+      "book": "short",
+      "type": "sell",
+      "code": "1808",
+      "name": "潤隆",
+      "price": 41.85,
+      "pnl": 8641.500000000015,
+      "reason": "停利",
+      "date": "2026-12-01"
+    },
+    {
+      "book": "short",
+      "type": "sell",
       "code": "2385",
       "name": "群光",
-      "price": 99,
-      "shares": 1010,
-      "date": "2026-11-30"
+      "price": 93.1,
+      "pnl": -6516,
+      "reason": "停損"
     }
   ],
   "equity": [
@@ -1176,6 +1213,12 @@
       "short": -10.65,
       "mid": -9.04,
       "bench": -10.4
+    },
+    {
+      "date": "2026-12-02",
+      "short": -10.9,
+      "mid": -8.2,
+      "bench": -10.03
     }
   ],
   "openEvents": {
