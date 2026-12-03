@@ -1,6 +1,6 @@
 {
   "startDate": "2026-10-21",
-  "lastDate": "2026-12-02",
+  "lastDate": "2026-12-03",
   "benchmark": {
     "code": "0050",
     "startClose": 108.15
@@ -59,7 +59,23 @@
           "source": "official"
         }
       ],
-      "pending": [],
+      "pending": [
+        {
+          "code": "4576",
+          "name": "大銀微系統",
+          "signalDate": "2026-12-03"
+        },
+        {
+          "code": "6443",
+          "name": "元晶",
+          "signalDate": "2026-12-03"
+        },
+        {
+          "code": "2313",
+          "name": "華通",
+          "signalDate": "2026-12-03"
+        }
+      ],
       "closed": [
         {
           "code": "2324",
@@ -1021,36 +1037,7 @@
       ]
     }
   },
-  "lastEvents": [
-    {
-      "book": "short",
-      "type": "buy",
-      "code": "1808",
-      "name": "潤隆",
-      "price": 38.3,
-      "shares": 2610,
-      "date": "2026-12-01"
-    },
-    {
-      "book": "short",
-      "type": "sell",
-      "code": "1808",
-      "name": "潤隆",
-      "price": 41.85,
-      "pnl": 8641.500000000015,
-      "reason": "停利",
-      "date": "2026-12-01"
-    },
-    {
-      "book": "short",
-      "type": "sell",
-      "code": "2385",
-      "name": "群光",
-      "price": 93.1,
-      "pnl": -6516,
-      "reason": "停損"
-    }
-  ],
+  "lastEvents": [],
   "equity": [
     {
       "date": "2026-10-21",
@@ -1219,6 +1206,12 @@
       "short": -10.9,
       "mid": -8.2,
       "bench": -10.03
+    },
+    {
+      "date": "2026-12-03",
+      "short": -10.8,
+      "mid": -6.25,
+      "bench": -8.28
     }
   ],
   "openEvents": {
