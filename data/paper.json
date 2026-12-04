@@ -57,25 +57,39 @@
           "shares": 2493,
           "cost": 100111.3,
           "source": "official"
-        }
-      ],
-      "pending": [
+        },
         {
           "code": "4576",
           "name": "大銀微系統",
-          "signalDate": "2026-12-03"
+          "signalDate": "2026-12-03",
+          "buyDate": "2026-12-04",
+          "buyPrice": 226.5,
+          "shares": 441,
+          "cost": 100028.5,
+          "source": "realtime"
         },
         {
           "code": "6443",
           "name": "元晶",
-          "signalDate": "2026-12-03"
+          "signalDate": "2026-12-03",
+          "buyDate": "2026-12-04",
+          "buyPrice": 29.45,
+          "shares": 3395,
+          "cost": 100124.75,
+          "source": "realtime"
         },
         {
           "code": "2313",
           "name": "華通",
-          "signalDate": "2026-12-03"
+          "signalDate": "2026-12-03",
+          "buyDate": "2026-12-04",
+          "buyPrice": 235.5,
+          "shares": 424,
+          "cost": 99994,
+          "source": "realtime"
         }
       ],
+      "pending": [],
       "closed": [
         {
           "code": "2324",
@@ -1215,16 +1229,34 @@
     }
   ],
   "openEvents": {
-    "date": "2026-11-30",
+    "date": "2026-12-04",
     "events": [
       {
         "book": "short",
         "type": "buy",
-        "code": "2385",
-        "name": "群光",
-        "price": 99,
-        "shares": 1010,
-        "date": "2026-11-30"
+        "code": "4576",
+        "name": "大銀微系統",
+        "price": 226.5,
+        "shares": 441,
+        "date": "2026-12-04"
+      },
+      {
+        "book": "short",
+        "type": "buy",
+        "code": "6443",
+        "name": "元晶",
+        "price": 29.45,
+        "shares": 3395,
+        "date": "2026-12-04"
+      },
+      {
+        "book": "short",
+        "type": "buy",
+        "code": "2313",
+        "name": "華通",
+        "price": 235.5,
+        "shares": 424,
+        "date": "2026-12-04"
       }
     ]
   }
