@@ -1,6 +1,6 @@
 {
   "startDate": "2026-10-21",
-  "lastDate": "2026-12-03",
+  "lastDate": "2026-12-04",
   "benchmark": {
     "code": "0050",
     "startClose": 108.15
@@ -66,30 +66,26 @@
           "buyPrice": 226.5,
           "shares": 441,
           "cost": 100028.5,
-          "source": "realtime"
-        },
-        {
-          "code": "6443",
-          "name": "元晶",
-          "signalDate": "2026-12-03",
-          "buyDate": "2026-12-04",
-          "buyPrice": 29.45,
-          "shares": 3395,
-          "cost": 100124.75,
-          "source": "realtime"
-        },
-        {
-          "code": "2313",
-          "name": "華通",
-          "signalDate": "2026-12-03",
-          "buyDate": "2026-12-04",
-          "buyPrice": 235.5,
-          "shares": 424,
-          "cost": 99994,
-          "source": "realtime"
+          "source": "official"
         }
       ],
-      "pending": [],
+      "pending": [
+        {
+          "code": "6526",
+          "name": "達發",
+          "signalDate": "2026-12-04"
+        },
+        {
+          "code": "6214",
+          "name": "精誠",
+          "signalDate": "2026-12-04"
+        },
+        {
+          "code": "2548",
+          "name": "華固",
+          "signalDate": "2026-12-04"
+        }
+      ],
       "closed": [
         {
           "code": "2324",
@@ -855,6 +851,40 @@
           "pnlPct": -6.51,
           "reason": "停損",
           "heldDays": 2
+        },
+        {
+          "code": "6443",
+          "name": "元晶",
+          "signalDate": "2026-12-03",
+          "buyDate": "2026-12-04",
+          "buyPrice": 29.45,
+          "shares": 3395,
+          "cost": 100124.75,
+          "source": "official",
+          "sellDate": "2026-12-04",
+          "sellPrice": 27,
+          "proceeds": 91261,
+          "pnl": -8863.75,
+          "pnlPct": -8.85,
+          "reason": "停損",
+          "heldDays": 0
+        },
+        {
+          "code": "2313",
+          "name": "華通",
+          "signalDate": "2026-12-03",
+          "buyDate": "2026-12-04",
+          "buyPrice": 235.5,
+          "shares": 424,
+          "cost": 99994,
+          "source": "official",
+          "sellDate": "2026-12-04",
+          "sellPrice": 217,
+          "proceeds": 91601,
+          "pnl": -8393,
+          "pnlPct": -8.39,
+          "reason": "停損",
+          "heldDays": 0
         }
       ]
     },
@@ -961,7 +991,13 @@
           "source": "official"
         }
       ],
-      "pending": [],
+      "pending": [
+        {
+          "code": "9939",
+          "name": "宏全",
+          "signalDate": "2026-12-04"
+        }
+      ],
       "closed": [
         {
           "code": "2347",
@@ -1051,7 +1087,53 @@
       ]
     }
   },
-  "lastEvents": [],
+  "lastEvents": [
+    {
+      "book": "short",
+      "type": "buy",
+      "code": "4576",
+      "name": "大銀微系統",
+      "price": 226.5,
+      "shares": 441,
+      "date": "2026-12-04"
+    },
+    {
+      "book": "short",
+      "type": "buy",
+      "code": "6443",
+      "name": "元晶",
+      "price": 29.45,
+      "shares": 3395,
+      "date": "2026-12-04"
+    },
+    {
+      "book": "short",
+      "type": "buy",
+      "code": "2313",
+      "name": "華通",
+      "price": 235.5,
+      "shares": 424,
+      "date": "2026-12-04"
+    },
+    {
+      "book": "short",
+      "type": "sell",
+      "code": "6443",
+      "name": "元晶",
+      "price": 27,
+      "pnl": -8863.75,
+      "reason": "停損"
+    },
+    {
+      "book": "short",
+      "type": "sell",
+      "code": "2313",
+      "name": "華通",
+      "price": 217,
+      "pnl": -8393,
+      "reason": "停損"
+    }
+  ],
   "equity": [
     {
       "date": "2026-10-21",
@@ -1226,6 +1308,12 @@
       "short": -10.8,
       "mid": -6.25,
       "bench": -8.28
+    },
+    {
+      "date": "2026-12-04",
+      "short": -12.4,
+      "mid": -7.75,
+      "bench": -10.86
     }
   ],
   "openEvents": {
