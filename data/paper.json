@@ -1,6 +1,6 @@
 {
   "startDate": "2026-10-21",
-  "lastDate": "2026-12-04",
+  "lastDate": "2026-12-07",
   "benchmark": {
     "code": "0050",
     "startClose": 108.15
@@ -8,16 +8,6 @@
   "books": {
     "short": {
       "positions": [
-        {
-          "code": "5522",
-          "name": "遠雄",
-          "signalDate": "2026-11-20",
-          "buyDate": "2026-11-23",
-          "buyPrice": 61.7,
-          "shares": 1620,
-          "cost": 100096,
-          "source": "official"
-        },
         {
           "code": "2412",
           "name": "中華電",
@@ -76,7 +66,7 @@
           "buyPrice": 732,
           "shares": 136,
           "cost": 99693,
-          "source": "realtime"
+          "source": "official"
         },
         {
           "code": "6214",
@@ -86,7 +76,7 @@
           "buyPrice": 188.5,
           "shares": 530,
           "cost": 100047,
-          "source": "realtime"
+          "source": "official"
         },
         {
           "code": "2548",
@@ -96,10 +86,16 @@
           "buyPrice": 98.1,
           "shares": 1019,
           "cost": 100105.9,
-          "source": "realtime"
+          "source": "official"
         }
       ],
-      "pending": [],
+      "pending": [
+        {
+          "code": "6213",
+          "name": "聯茂",
+          "signalDate": "2026-12-07"
+        }
+      ],
       "closed": [
         {
           "code": "2324",
@@ -899,6 +895,23 @@
           "pnlPct": -8.39,
           "reason": "停損",
           "heldDays": 0
+        },
+        {
+          "code": "5522",
+          "name": "遠雄",
+          "signalDate": "2026-11-20",
+          "buyDate": "2026-11-23",
+          "buyPrice": 61.7,
+          "shares": 1620,
+          "cost": 100096,
+          "source": "official",
+          "sellDate": "2026-12-07",
+          "sellPrice": 62.6,
+          "proceeds": 100964,
+          "pnl": 868,
+          "pnlPct": 0.87,
+          "reason": "到期",
+          "heldDays": 10
         }
       ]
     },
@@ -1099,47 +1112,46 @@
     {
       "book": "short",
       "type": "buy",
-      "code": "4576",
-      "name": "大銀微系統",
-      "price": 226.5,
-      "shares": 441,
-      "date": "2026-12-04"
+      "code": "6526",
+      "name": "達發",
+      "price": 732,
+      "shares": 136,
+      "date": "2026-12-07"
     },
     {
       "book": "short",
       "type": "buy",
-      "code": "6443",
-      "name": "元晶",
-      "price": 29.45,
-      "shares": 3395,
-      "date": "2026-12-04"
+      "code": "6214",
+      "name": "精誠",
+      "price": 188.5,
+      "shares": 530,
+      "date": "2026-12-07"
     },
     {
       "book": "short",
       "type": "buy",
-      "code": "2313",
-      "name": "華通",
-      "price": 235.5,
-      "shares": 424,
-      "date": "2026-12-04"
+      "code": "2548",
+      "name": "華固",
+      "price": 98.1,
+      "shares": 1019,
+      "date": "2026-12-07"
+    },
+    {
+      "book": "mid",
+      "type": "cancel",
+      "code": "9939",
+      "name": "宏全",
+      "reason": "持股已滿",
+      "date": "2026-12-07"
     },
     {
       "book": "short",
       "type": "sell",
-      "code": "6443",
-      "name": "元晶",
-      "price": 27,
-      "pnl": -8863.75,
-      "reason": "停損"
-    },
-    {
-      "book": "short",
-      "type": "sell",
-      "code": "2313",
-      "name": "華通",
-      "price": 217,
-      "pnl": -8393,
-      "reason": "停損"
+      "code": "5522",
+      "name": "遠雄",
+      "price": 62.6,
+      "pnl": 868,
+      "reason": "到期"
     }
   ],
   "equity": [
@@ -1322,6 +1334,12 @@
       "short": -12.4,
       "mid": -7.75,
       "bench": -10.86
+    },
+    {
+      "date": "2026-12-07",
+      "short": -13.24,
+      "mid": -9.85,
+      "bench": -15.26
     }
   ],
   "openEvents": {
