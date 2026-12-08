@@ -87,15 +87,19 @@
           "shares": 1019,
           "cost": 100105.9,
           "source": "official"
-        }
-      ],
-      "pending": [
+        },
         {
           "code": "6213",
           "name": "聯茂",
-          "signalDate": "2026-12-07"
+          "signalDate": "2026-12-07",
+          "buyDate": "2026-12-08",
+          "buyPrice": 517,
+          "shares": 193,
+          "cost": 99923,
+          "source": "realtime"
         }
       ],
+      "pending": [],
       "closed": [
         {
           "code": "2324",
@@ -1343,42 +1347,16 @@
     }
   ],
   "openEvents": {
-    "date": "2026-12-07",
+    "date": "2026-12-08",
     "events": [
       {
         "book": "short",
         "type": "buy",
-        "code": "6526",
-        "name": "達發",
-        "price": 732,
-        "shares": 136,
-        "date": "2026-12-07"
-      },
-      {
-        "book": "short",
-        "type": "buy",
-        "code": "6214",
-        "name": "精誠",
-        "price": 188.5,
-        "shares": 530,
-        "date": "2026-12-07"
-      },
-      {
-        "book": "short",
-        "type": "buy",
-        "code": "2548",
-        "name": "華固",
-        "price": 98.1,
-        "shares": 1019,
-        "date": "2026-12-07"
-      },
-      {
-        "book": "mid",
-        "type": "cancel",
-        "code": "9939",
-        "name": "宏全",
-        "reason": "持股已滿",
-        "date": "2026-12-07"
+        "code": "6213",
+        "name": "聯茂",
+        "price": 517,
+        "shares": 193,
+        "date": "2026-12-08"
       }
     ]
   }
