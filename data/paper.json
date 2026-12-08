@@ -1,6 +1,6 @@
 {
   "startDate": "2026-10-21",
-  "lastDate": "2026-12-07",
+  "lastDate": "2026-12-08",
   "benchmark": {
     "code": "0050",
     "startClose": 108.15
@@ -8,26 +8,6 @@
   "books": {
     "short": {
       "positions": [
-        {
-          "code": "2412",
-          "name": "中華電",
-          "signalDate": "2026-11-23",
-          "buyDate": "2026-11-24",
-          "buyPrice": 162,
-          "shares": 617,
-          "cost": 100096,
-          "source": "official"
-        },
-        {
-          "code": "2618",
-          "name": "長榮航",
-          "signalDate": "2026-11-24",
-          "buyDate": "2026-11-25",
-          "buyPrice": 47,
-          "shares": 2127,
-          "cost": 100111,
-          "source": "official"
-        },
         {
           "code": "3023",
           "name": "信邦",
@@ -96,10 +76,26 @@
           "buyPrice": 517,
           "shares": 193,
           "cost": 99923,
-          "source": "realtime"
+          "source": "official"
         }
       ],
-      "pending": [],
+      "pending": [
+        {
+          "code": "2030",
+          "name": "彰源",
+          "signalDate": "2026-12-08"
+        },
+        {
+          "code": "1808",
+          "name": "潤隆",
+          "signalDate": "2026-12-08"
+        },
+        {
+          "code": "2395",
+          "name": "研華",
+          "signalDate": "2026-12-08"
+        }
+      ],
       "closed": [
         {
           "code": "2324",
@@ -916,6 +912,40 @@
           "pnlPct": 0.87,
           "reason": "到期",
           "heldDays": 10
+        },
+        {
+          "code": "2412",
+          "name": "中華電",
+          "signalDate": "2026-11-23",
+          "buyDate": "2026-11-24",
+          "buyPrice": 162,
+          "shares": 617,
+          "cost": 100096,
+          "source": "official",
+          "sellDate": "2026-12-08",
+          "sellPrice": 164.5,
+          "proceeds": 101048.5,
+          "pnl": 952.5,
+          "pnlPct": 0.95,
+          "reason": "到期",
+          "heldDays": 10
+        },
+        {
+          "code": "2618",
+          "name": "長榮航",
+          "signalDate": "2026-11-24",
+          "buyDate": "2026-11-25",
+          "buyPrice": 47,
+          "shares": 2127,
+          "cost": 100111,
+          "source": "official",
+          "sellDate": "2026-12-08",
+          "sellPrice": 44.25,
+          "proceeds": 93703.75,
+          "pnl": -6407.25,
+          "pnlPct": -6.4,
+          "reason": "停損",
+          "heldDays": 9
         }
       ]
     },
@@ -1116,46 +1146,29 @@
     {
       "book": "short",
       "type": "buy",
-      "code": "6526",
-      "name": "達發",
-      "price": 732,
-      "shares": 136,
-      "date": "2026-12-07"
-    },
-    {
-      "book": "short",
-      "type": "buy",
-      "code": "6214",
-      "name": "精誠",
-      "price": 188.5,
-      "shares": 530,
-      "date": "2026-12-07"
-    },
-    {
-      "book": "short",
-      "type": "buy",
-      "code": "2548",
-      "name": "華固",
-      "price": 98.1,
-      "shares": 1019,
-      "date": "2026-12-07"
-    },
-    {
-      "book": "mid",
-      "type": "cancel",
-      "code": "9939",
-      "name": "宏全",
-      "reason": "持股已滿",
-      "date": "2026-12-07"
+      "code": "6213",
+      "name": "聯茂",
+      "price": 517,
+      "shares": 193,
+      "date": "2026-12-08"
     },
     {
       "book": "short",
       "type": "sell",
-      "code": "5522",
-      "name": "遠雄",
-      "price": 62.6,
-      "pnl": 868,
+      "code": "2412",
+      "name": "中華電",
+      "price": 164.5,
+      "pnl": 952.5,
       "reason": "到期"
+    },
+    {
+      "book": "short",
+      "type": "sell",
+      "code": "2618",
+      "name": "長榮航",
+      "price": 44.25,
+      "pnl": -6407.25,
+      "reason": "停損"
     }
   ],
   "equity": [
@@ -1344,6 +1357,12 @@
       "short": -13.24,
       "mid": -9.85,
       "bench": -15.26
+    },
+    {
+      "date": "2026-12-08",
+      "short": -13.04,
+      "mid": -7.98,
+      "bench": -15.58
     }
   ],
   "openEvents": {
