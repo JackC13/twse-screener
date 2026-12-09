@@ -77,25 +77,39 @@
           "shares": 193,
           "cost": 99923,
           "source": "official"
-        }
-      ],
-      "pending": [
+        },
         {
           "code": "2030",
           "name": "彰源",
-          "signalDate": "2026-12-08"
+          "signalDate": "2026-12-08",
+          "buyDate": "2026-12-09",
+          "buyPrice": 25,
+          "shares": 4000,
+          "cost": 100142,
+          "source": "realtime"
         },
         {
           "code": "1808",
           "name": "潤隆",
-          "signalDate": "2026-12-08"
+          "signalDate": "2026-12-08",
+          "buyDate": "2026-12-09",
+          "buyPrice": 43.25,
+          "shares": 2312,
+          "cost": 100136,
+          "source": "realtime"
         },
         {
           "code": "2395",
           "name": "研華",
-          "signalDate": "2026-12-08"
+          "signalDate": "2026-12-08",
+          "buyDate": "2026-12-09",
+          "buyPrice": 668,
+          "shares": 149,
+          "cost": 99673,
+          "source": "realtime"
         }
       ],
+      "pending": [],
       "closed": [
         {
           "code": "2324",
@@ -1366,16 +1380,34 @@
     }
   ],
   "openEvents": {
-    "date": "2026-12-08",
+    "date": "2026-12-09",
     "events": [
       {
         "book": "short",
         "type": "buy",
-        "code": "6213",
-        "name": "聯茂",
-        "price": 517,
-        "shares": 193,
-        "date": "2026-12-08"
+        "code": "2030",
+        "name": "彰源",
+        "price": 25,
+        "shares": 4000,
+        "date": "2026-12-09"
+      },
+      {
+        "book": "short",
+        "type": "buy",
+        "code": "1808",
+        "name": "潤隆",
+        "price": 43.25,
+        "shares": 2312,
+        "date": "2026-12-09"
+      },
+      {
+        "book": "short",
+        "type": "buy",
+        "code": "2395",
+        "name": "研華",
+        "price": 668,
+        "shares": 149,
+        "date": "2026-12-09"
       }
     ]
   }
