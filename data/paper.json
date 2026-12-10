@@ -1,6 +1,6 @@
 {
   "startDate": "2026-10-21",
-  "lastDate": "2026-12-08",
+  "lastDate": "2026-12-09",
   "benchmark": {
     "code": "0050",
     "startClose": 108.15
@@ -8,26 +8,6 @@
   "books": {
     "short": {
       "positions": [
-        {
-          "code": "3023",
-          "name": "信邦",
-          "signalDate": "2026-11-24",
-          "buyDate": "2026-11-25",
-          "buyPrice": 276,
-          "shares": 362,
-          "cost": 100054,
-          "source": "official"
-        },
-        {
-          "code": "1229",
-          "name": "聯華",
-          "signalDate": "2026-11-24",
-          "buyDate": "2026-11-25",
-          "buyPrice": 40.1,
-          "shares": 2493,
-          "cost": 100111.3,
-          "source": "official"
-        },
         {
           "code": "4576",
           "name": "大銀微系統",
@@ -46,16 +26,6 @@
           "buyPrice": 732,
           "shares": 136,
           "cost": 99693,
-          "source": "official"
-        },
-        {
-          "code": "6214",
-          "name": "精誠",
-          "signalDate": "2026-12-04",
-          "buyDate": "2026-12-07",
-          "buyPrice": 188.5,
-          "shares": 530,
-          "cost": 100047,
           "source": "official"
         },
         {
@@ -86,7 +56,7 @@
           "buyPrice": 25,
           "shares": 4000,
           "cost": 100142,
-          "source": "realtime"
+          "source": "official"
         },
         {
           "code": "1808",
@@ -96,7 +66,7 @@
           "buyPrice": 43.25,
           "shares": 2312,
           "cost": 100136,
-          "source": "realtime"
+          "source": "official"
         },
         {
           "code": "2395",
@@ -106,10 +76,21 @@
           "buyPrice": 668,
           "shares": 149,
           "cost": 99673,
-          "source": "realtime"
+          "source": "official"
         }
       ],
-      "pending": [],
+      "pending": [
+        {
+          "code": "3022",
+          "name": "威強電",
+          "signalDate": "2026-12-09"
+        },
+        {
+          "code": "6957",
+          "name": "裕慶-KY",
+          "signalDate": "2026-12-09"
+        }
+      ],
       "closed": [
         {
           "code": "2324",
@@ -960,6 +941,57 @@
           "pnlPct": -6.4,
           "reason": "停損",
           "heldDays": 9
+        },
+        {
+          "code": "3023",
+          "name": "信邦",
+          "signalDate": "2026-11-24",
+          "buyDate": "2026-11-25",
+          "buyPrice": 276,
+          "shares": 362,
+          "cost": 100054,
+          "source": "official",
+          "sellDate": "2026-12-09",
+          "sellPrice": 279,
+          "proceeds": 100553,
+          "pnl": 499,
+          "pnlPct": 0.5,
+          "reason": "到期",
+          "heldDays": 10
+        },
+        {
+          "code": "1229",
+          "name": "聯華",
+          "signalDate": "2026-11-24",
+          "buyDate": "2026-11-25",
+          "buyPrice": 40.1,
+          "shares": 2493,
+          "cost": 100111.3,
+          "source": "official",
+          "sellDate": "2026-12-09",
+          "sellPrice": 41.45,
+          "proceeds": 102877.85,
+          "pnl": 2766.550000000003,
+          "pnlPct": 2.76,
+          "reason": "到期",
+          "heldDays": 10
+        },
+        {
+          "code": "6214",
+          "name": "精誠",
+          "signalDate": "2026-12-04",
+          "buyDate": "2026-12-07",
+          "buyPrice": 188.5,
+          "shares": 530,
+          "cost": 100047,
+          "source": "official",
+          "sellDate": "2026-12-09",
+          "sellPrice": 179,
+          "proceeds": 94451,
+          "pnl": -5596,
+          "pnlPct": -5.59,
+          "reason": "停損",
+          "heldDays": 2
         }
       ]
     },
@@ -1160,28 +1192,55 @@
     {
       "book": "short",
       "type": "buy",
-      "code": "6213",
-      "name": "聯茂",
-      "price": 517,
-      "shares": 193,
-      "date": "2026-12-08"
+      "code": "2030",
+      "name": "彰源",
+      "price": 25,
+      "shares": 4000,
+      "date": "2026-12-09"
+    },
+    {
+      "book": "short",
+      "type": "buy",
+      "code": "1808",
+      "name": "潤隆",
+      "price": 43.25,
+      "shares": 2312,
+      "date": "2026-12-09"
+    },
+    {
+      "book": "short",
+      "type": "buy",
+      "code": "2395",
+      "name": "研華",
+      "price": 668,
+      "shares": 149,
+      "date": "2026-12-09"
     },
     {
       "book": "short",
       "type": "sell",
-      "code": "2412",
-      "name": "中華電",
-      "price": 164.5,
-      "pnl": 952.5,
+      "code": "3023",
+      "name": "信邦",
+      "price": 279,
+      "pnl": 499,
       "reason": "到期"
     },
     {
       "book": "short",
       "type": "sell",
-      "code": "2618",
-      "name": "長榮航",
-      "price": 44.25,
-      "pnl": -6407.25,
+      "code": "1229",
+      "name": "聯華",
+      "price": 41.45,
+      "pnl": 2766.550000000003,
+      "reason": "到期"
+    },
+    {
+      "book": "short",
+      "type": "sell",
+      "code": "6214",
+      "name": "精誠",
+      "price": 179,
+      "pnl": -5596,
       "reason": "停損"
     }
   ],
@@ -1377,6 +1436,12 @@
       "short": -13.04,
       "mid": -7.98,
       "bench": -15.58
+    },
+    {
+      "date": "2026-12-09",
+      "short": -12.65,
+      "mid": -7.62,
+      "bench": -16.37
     }
   ],
   "openEvents": {
