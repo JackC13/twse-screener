@@ -77,20 +77,29 @@
           "shares": 149,
           "cost": 99673,
           "source": "official"
-        }
-      ],
-      "pending": [
+        },
         {
           "code": "3022",
           "name": "威強電",
-          "signalDate": "2026-12-09"
+          "signalDate": "2026-12-09",
+          "buyDate": "2026-12-10",
+          "buyPrice": 79.4,
+          "shares": 1259,
+          "cost": 100106.6,
+          "source": "realtime"
         },
         {
           "code": "6957",
           "name": "裕慶-KY",
-          "signalDate": "2026-12-09"
+          "signalDate": "2026-12-09",
+          "buyDate": "2026-12-10",
+          "buyPrice": 540,
+          "shares": 185,
+          "cost": 100042,
+          "source": "realtime"
         }
       ],
+      "pending": [],
       "closed": [
         {
           "code": "2324",
@@ -1445,34 +1454,25 @@
     }
   ],
   "openEvents": {
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "events": [
       {
         "book": "short",
         "type": "buy",
-        "code": "2030",
-        "name": "彰源",
-        "price": 25,
-        "shares": 4000,
-        "date": "2026-12-09"
+        "code": "3022",
+        "name": "威強電",
+        "price": 79.4,
+        "shares": 1259,
+        "date": "2026-12-10"
       },
       {
         "book": "short",
         "type": "buy",
-        "code": "1808",
-        "name": "潤隆",
-        "price": 43.25,
-        "shares": 2312,
-        "date": "2026-12-09"
-      },
-      {
-        "book": "short",
-        "type": "buy",
-        "code": "2395",
-        "name": "研華",
-        "price": 668,
-        "shares": 149,
-        "date": "2026-12-09"
+        "code": "6957",
+        "name": "裕慶-KY",
+        "price": 540,
+        "shares": 185,
+        "date": "2026-12-10"
       }
     ]
   }
