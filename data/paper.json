@@ -1,6 +1,6 @@
 {
   "startDate": "2026-10-21",
-  "lastDate": "2026-12-09",
+  "lastDate": "2026-12-10",
   "benchmark": {
     "code": "0050",
     "startClose": 108.15
@@ -8,16 +8,6 @@
   "books": {
     "short": {
       "positions": [
-        {
-          "code": "4576",
-          "name": "大銀微系統",
-          "signalDate": "2026-12-03",
-          "buyDate": "2026-12-04",
-          "buyPrice": 226.5,
-          "shares": 441,
-          "cost": 100028.5,
-          "source": "official"
-        },
         {
           "code": "6526",
           "name": "達發",
@@ -86,7 +76,7 @@
           "buyPrice": 79.4,
           "shares": 1259,
           "cost": 100106.6,
-          "source": "realtime"
+          "source": "official"
         },
         {
           "code": "6957",
@@ -96,10 +86,26 @@
           "buyPrice": 540,
           "shares": 185,
           "cost": 100042,
-          "source": "realtime"
+          "source": "official"
         }
       ],
-      "pending": [],
+      "pending": [
+        {
+          "code": "4540",
+          "name": "全球傳動",
+          "signalDate": "2026-12-10"
+        },
+        {
+          "code": "1409",
+          "name": "新纖",
+          "signalDate": "2026-12-10"
+        },
+        {
+          "code": "1229",
+          "name": "聯華",
+          "signalDate": "2026-12-10"
+        }
+      ],
       "closed": [
         {
           "code": "2324",
@@ -1001,6 +1007,23 @@
           "pnlPct": -5.59,
           "reason": "停損",
           "heldDays": 2
+        },
+        {
+          "code": "4576",
+          "name": "大銀微系統",
+          "signalDate": "2026-12-03",
+          "buyDate": "2026-12-04",
+          "buyPrice": 226.5,
+          "shares": 441,
+          "cost": 100028.5,
+          "source": "official",
+          "sellDate": "2026-12-10",
+          "sellPrice": 256,
+          "proceeds": 112398,
+          "pnl": 12369.5,
+          "pnlPct": 12.37,
+          "reason": "停利",
+          "heldDays": 4
         }
       ]
     },
@@ -1107,7 +1130,18 @@
           "source": "official"
         }
       ],
-      "pending": [],
+      "pending": [
+        {
+          "code": "2006",
+          "name": "東和鋼鐵",
+          "signalDate": "2026-12-10"
+        },
+        {
+          "code": "9939",
+          "name": "宏全",
+          "signalDate": "2026-12-10"
+        }
+      ],
       "closed": [
         {
           "code": "2347",
@@ -1201,56 +1235,29 @@
     {
       "book": "short",
       "type": "buy",
-      "code": "2030",
-      "name": "彰源",
-      "price": 25,
-      "shares": 4000,
-      "date": "2026-12-09"
+      "code": "3022",
+      "name": "威強電",
+      "price": 79.4,
+      "shares": 1259,
+      "date": "2026-12-10"
     },
     {
       "book": "short",
       "type": "buy",
-      "code": "1808",
-      "name": "潤隆",
-      "price": 43.25,
-      "shares": 2312,
-      "date": "2026-12-09"
-    },
-    {
-      "book": "short",
-      "type": "buy",
-      "code": "2395",
-      "name": "研華",
-      "price": 668,
-      "shares": 149,
-      "date": "2026-12-09"
+      "code": "6957",
+      "name": "裕慶-KY",
+      "price": 540,
+      "shares": 185,
+      "date": "2026-12-10"
     },
     {
       "book": "short",
       "type": "sell",
-      "code": "3023",
-      "name": "信邦",
-      "price": 279,
-      "pnl": 499,
-      "reason": "到期"
-    },
-    {
-      "book": "short",
-      "type": "sell",
-      "code": "1229",
-      "name": "聯華",
-      "price": 41.45,
-      "pnl": 2766.550000000003,
-      "reason": "到期"
-    },
-    {
-      "book": "short",
-      "type": "sell",
-      "code": "6214",
-      "name": "精誠",
-      "price": 179,
-      "pnl": -5596,
-      "reason": "停損"
+      "code": "4576",
+      "name": "大銀微系統",
+      "price": 256,
+      "pnl": 12369.5,
+      "reason": "停利"
     }
   ],
   "equity": [
@@ -1451,6 +1458,12 @@
       "short": -12.65,
       "mid": -7.62,
       "bench": -16.37
+    },
+    {
+      "date": "2026-12-10",
+      "short": -11.64,
+      "mid": -6.53,
+      "bench": -15.77
     }
   ],
   "openEvents": {
