@@ -1,6 +1,6 @@
 {
   "startDate": "2026-10-21",
-  "lastDate": "2026-12-10",
+  "lastDate": "2026-12-11",
   "benchmark": {
     "code": "0050",
     "startClose": 108.15
@@ -8,16 +8,6 @@
   "books": {
     "short": {
       "positions": [
-        {
-          "code": "6526",
-          "name": "達發",
-          "signalDate": "2026-12-04",
-          "buyDate": "2026-12-07",
-          "buyPrice": 732,
-          "shares": 136,
-          "cost": 99693,
-          "source": "official"
-        },
         {
           "code": "2548",
           "name": "華固",
@@ -29,16 +19,6 @@
           "source": "official"
         },
         {
-          "code": "6213",
-          "name": "聯茂",
-          "signalDate": "2026-12-07",
-          "buyDate": "2026-12-08",
-          "buyPrice": 517,
-          "shares": 193,
-          "cost": 99923,
-          "source": "official"
-        },
-        {
           "code": "2030",
           "name": "彰源",
           "signalDate": "2026-12-08",
@@ -46,16 +26,6 @@
           "buyPrice": 25,
           "shares": 4000,
           "cost": 100142,
-          "source": "official"
-        },
-        {
-          "code": "1808",
-          "name": "潤隆",
-          "signalDate": "2026-12-08",
-          "buyDate": "2026-12-09",
-          "buyPrice": 43.25,
-          "shares": 2312,
-          "cost": 100136,
           "source": "official"
         },
         {
@@ -79,31 +49,31 @@
           "source": "official"
         },
         {
-          "code": "6957",
-          "name": "裕慶-KY",
-          "signalDate": "2026-12-09",
-          "buyDate": "2026-12-10",
-          "buyPrice": 540,
-          "shares": 185,
-          "cost": 100042,
+          "code": "4540",
+          "name": "全球傳動",
+          "signalDate": "2026-12-10",
+          "buyDate": "2026-12-11",
+          "buyPrice": 54.9,
+          "shares": 1821,
+          "cost": 100114.9,
+          "source": "official"
+        },
+        {
+          "code": "1409",
+          "name": "新纖",
+          "signalDate": "2026-12-10",
+          "buyDate": "2026-12-11",
+          "buyPrice": 21.4,
+          "shares": 4672,
+          "cost": 100122.79999999999,
           "source": "official"
         }
       ],
       "pending": [
         {
-          "code": "4540",
-          "name": "全球傳動",
-          "signalDate": "2026-12-10"
-        },
-        {
-          "code": "1409",
-          "name": "新纖",
-          "signalDate": "2026-12-10"
-        },
-        {
-          "code": "1229",
-          "name": "聯華",
-          "signalDate": "2026-12-10"
+          "code": "1210",
+          "name": "大成",
+          "signalDate": "2026-12-11"
         }
       ],
       "closed": [
@@ -1024,6 +994,74 @@
           "pnlPct": 12.37,
           "reason": "停利",
           "heldDays": 4
+        },
+        {
+          "code": "6526",
+          "name": "達發",
+          "signalDate": "2026-12-04",
+          "buyDate": "2026-12-07",
+          "buyPrice": 732,
+          "shares": 136,
+          "cost": 99693,
+          "source": "official",
+          "sellDate": "2026-12-11",
+          "sellPrice": 691,
+          "proceeds": 93562,
+          "pnl": -6131,
+          "pnlPct": -6.15,
+          "reason": "停損",
+          "heldDays": 4
+        },
+        {
+          "code": "6213",
+          "name": "聯茂",
+          "signalDate": "2026-12-07",
+          "buyDate": "2026-12-08",
+          "buyPrice": 517,
+          "shares": 193,
+          "cost": 99923,
+          "source": "official",
+          "sellDate": "2026-12-11",
+          "sellPrice": 463,
+          "proceeds": 88964,
+          "pnl": -10959,
+          "pnlPct": -10.97,
+          "reason": "停損",
+          "heldDays": 3
+        },
+        {
+          "code": "1808",
+          "name": "潤隆",
+          "signalDate": "2026-12-08",
+          "buyDate": "2026-12-09",
+          "buyPrice": 43.25,
+          "shares": 2312,
+          "cost": 100136,
+          "source": "official",
+          "sellDate": "2026-12-11",
+          "sellPrice": 40.45,
+          "proceeds": 93107.40000000001,
+          "pnl": -7028.599999999991,
+          "pnlPct": -7.02,
+          "reason": "停損",
+          "heldDays": 2
+        },
+        {
+          "code": "6957",
+          "name": "裕慶-KY",
+          "signalDate": "2026-12-09",
+          "buyDate": "2026-12-10",
+          "buyPrice": 540,
+          "shares": 185,
+          "cost": 100042,
+          "source": "official",
+          "sellDate": "2026-12-11",
+          "sellPrice": 507,
+          "proceeds": 93381,
+          "pnl": -6661,
+          "pnlPct": -6.66,
+          "reason": "停損",
+          "heldDays": 1
         }
       ]
     },
@@ -1134,12 +1172,12 @@
         {
           "code": "2006",
           "name": "東和鋼鐵",
-          "signalDate": "2026-12-10"
+          "signalDate": "2026-12-11"
         },
         {
           "code": "9939",
           "name": "宏全",
-          "signalDate": "2026-12-10"
+          "signalDate": "2026-12-11"
         }
       ],
       "closed": [
@@ -1235,29 +1273,75 @@
     {
       "book": "short",
       "type": "buy",
-      "code": "3022",
-      "name": "威強電",
-      "price": 79.4,
-      "shares": 1259,
-      "date": "2026-12-10"
+      "code": "4540",
+      "name": "全球傳動",
+      "price": 54.9,
+      "shares": 1821
     },
     {
       "book": "short",
       "type": "buy",
-      "code": "6957",
-      "name": "裕慶-KY",
-      "price": 540,
-      "shares": 185,
-      "date": "2026-12-10"
+      "code": "1409",
+      "name": "新纖",
+      "price": 21.4,
+      "shares": 4672
+    },
+    {
+      "book": "short",
+      "type": "cancel",
+      "code": "1229",
+      "name": "聯華",
+      "reason": "持股已滿"
+    },
+    {
+      "book": "mid",
+      "type": "cancel",
+      "code": "2006",
+      "name": "東和鋼鐵",
+      "reason": "持股已滿"
+    },
+    {
+      "book": "mid",
+      "type": "cancel",
+      "code": "9939",
+      "name": "宏全",
+      "reason": "持股已滿"
     },
     {
       "book": "short",
       "type": "sell",
-      "code": "4576",
-      "name": "大銀微系統",
-      "price": 256,
-      "pnl": 12369.5,
-      "reason": "停利"
+      "code": "6526",
+      "name": "達發",
+      "price": 691,
+      "pnl": -6131,
+      "reason": "停損"
+    },
+    {
+      "book": "short",
+      "type": "sell",
+      "code": "6213",
+      "name": "聯茂",
+      "price": 463,
+      "pnl": -10959,
+      "reason": "停損"
+    },
+    {
+      "book": "short",
+      "type": "sell",
+      "code": "1808",
+      "name": "潤隆",
+      "price": 40.45,
+      "pnl": -7028.599999999991,
+      "reason": "停損"
+    },
+    {
+      "book": "short",
+      "type": "sell",
+      "code": "6957",
+      "name": "裕慶-KY",
+      "price": 507,
+      "pnl": -6661,
+      "reason": "停損"
     }
   ],
   "equity": [
@@ -1464,6 +1548,12 @@
       "short": -11.64,
       "mid": -6.53,
       "bench": -15.77
+    },
+    {
+      "date": "2026-12-11",
+      "short": -16.69,
+      "mid": -10.5,
+      "bench": -20.34
     }
   ],
   "openEvents": {
