@@ -67,15 +67,19 @@
           "shares": 4672,
           "cost": 100122.79999999999,
           "source": "official"
-        }
-      ],
-      "pending": [
+        },
         {
           "code": "1210",
           "name": "大成",
-          "signalDate": "2026-12-11"
+          "signalDate": "2026-12-11",
+          "buyDate": "2026-12-14",
+          "buyPrice": 53.1,
+          "shares": 1883,
+          "cost": 100129.3,
+          "source": "realtime"
         }
       ],
+      "pending": [],
       "closed": [
         {
           "code": "2324",
@@ -1168,18 +1172,7 @@
           "source": "official"
         }
       ],
-      "pending": [
-        {
-          "code": "2006",
-          "name": "東和鋼鐵",
-          "signalDate": "2026-12-11"
-        },
-        {
-          "code": "9939",
-          "name": "宏全",
-          "signalDate": "2026-12-11"
-        }
-      ],
+      "pending": [],
       "closed": [
         {
           "code": "2347",
@@ -1557,25 +1550,32 @@
     }
   ],
   "openEvents": {
-    "date": "2026-12-10",
+    "date": "2026-12-14",
     "events": [
       {
         "book": "short",
         "type": "buy",
-        "code": "3022",
-        "name": "威強電",
-        "price": 79.4,
-        "shares": 1259,
-        "date": "2026-12-10"
+        "code": "1210",
+        "name": "大成",
+        "price": 53.1,
+        "shares": 1883,
+        "date": "2026-12-14"
       },
       {
-        "book": "short",
-        "type": "buy",
-        "code": "6957",
-        "name": "裕慶-KY",
-        "price": 540,
-        "shares": 185,
-        "date": "2026-12-10"
+        "book": "mid",
+        "type": "cancel",
+        "code": "2006",
+        "name": "東和鋼鐵",
+        "reason": "持股已滿",
+        "date": "2026-12-14"
+      },
+      {
+        "book": "mid",
+        "type": "cancel",
+        "code": "9939",
+        "name": "宏全",
+        "reason": "持股已滿",
+        "date": "2026-12-14"
       }
     ]
   }
