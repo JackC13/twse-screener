@@ -1,6 +1,6 @@
 {
   "startDate": "2026-10-21",
-  "lastDate": "2026-12-11",
+  "lastDate": "2026-12-15",
   "benchmark": {
     "code": "0050",
     "startClose": 108.15
@@ -49,16 +49,6 @@
           "source": "official"
         },
         {
-          "code": "4540",
-          "name": "全球傳動",
-          "signalDate": "2026-12-10",
-          "buyDate": "2026-12-11",
-          "buyPrice": 54.9,
-          "shares": 1821,
-          "cost": 100114.9,
-          "source": "official"
-        },
-        {
           "code": "1409",
           "name": "新纖",
           "signalDate": "2026-12-10",
@@ -76,7 +66,7 @@
           "buyPrice": 53.1,
           "shares": 1883,
           "cost": 100129.3,
-          "source": "realtime"
+          "source": "official"
         }
       ],
       "pending": [],
@@ -1066,6 +1056,23 @@
           "pnlPct": -6.66,
           "reason": "停損",
           "heldDays": 1
+        },
+        {
+          "code": "4540",
+          "name": "全球傳動",
+          "signalDate": "2026-12-10",
+          "buyDate": "2026-12-11",
+          "buyPrice": 54.9,
+          "shares": 1821,
+          "cost": 100114.9,
+          "source": "official",
+          "sellDate": "2026-12-14",
+          "sellPrice": 50.1,
+          "proceeds": 90829.1,
+          "pnl": -9285.799999999988,
+          "pnlPct": -9.28,
+          "reason": "停損",
+          "heldDays": 1
         }
       ]
     },
@@ -1129,16 +1136,6 @@
           "buyPrice": 21.5,
           "shares": 4651,
           "cost": 100138.5,
-          "source": "official"
-        },
-        {
-          "code": "3209",
-          "name": "全科",
-          "signalDate": "2026-11-11",
-          "buyDate": "2026-11-12",
-          "buyPrice": 47.6,
-          "shares": 2100,
-          "cost": 100102,
           "source": "official"
         },
         {
@@ -1258,6 +1255,23 @@
           "pnlPct": -18.68,
           "reason": "停損",
           "heldDays": 15
+        },
+        {
+          "code": "3209",
+          "name": "全科",
+          "signalDate": "2026-11-11",
+          "buyDate": "2026-11-12",
+          "buyPrice": 47.6,
+          "shares": 2100,
+          "cost": 100102,
+          "source": "official",
+          "sellDate": "2026-12-14",
+          "sellPrice": 40.25,
+          "proceeds": 84152,
+          "pnl": -15950,
+          "pnlPct": -15.93,
+          "reason": "停損",
+          "heldDays": 22
         }
       ]
     }
@@ -1265,76 +1279,23 @@
   "lastEvents": [
     {
       "book": "short",
-      "type": "buy",
+      "type": "sell",
       "code": "4540",
       "name": "全球傳動",
-      "price": 54.9,
-      "shares": 1821
-    },
-    {
-      "book": "short",
-      "type": "buy",
-      "code": "1409",
-      "name": "新纖",
-      "price": 21.4,
-      "shares": 4672
-    },
-    {
-      "book": "short",
-      "type": "cancel",
-      "code": "1229",
-      "name": "聯華",
-      "reason": "持股已滿"
+      "price": 50.1,
+      "pnl": -9285.799999999988,
+      "reason": "停損",
+      "date": "2026-12-14"
     },
     {
       "book": "mid",
-      "type": "cancel",
-      "code": "2006",
-      "name": "東和鋼鐵",
-      "reason": "持股已滿"
-    },
-    {
-      "book": "mid",
-      "type": "cancel",
-      "code": "9939",
-      "name": "宏全",
-      "reason": "持股已滿"
-    },
-    {
-      "book": "short",
       "type": "sell",
-      "code": "6526",
-      "name": "達發",
-      "price": 691,
-      "pnl": -6131,
-      "reason": "停損"
-    },
-    {
-      "book": "short",
-      "type": "sell",
-      "code": "6213",
-      "name": "聯茂",
-      "price": 463,
-      "pnl": -10959,
-      "reason": "停損"
-    },
-    {
-      "book": "short",
-      "type": "sell",
-      "code": "1808",
-      "name": "潤隆",
-      "price": 40.45,
-      "pnl": -7028.599999999991,
-      "reason": "停損"
-    },
-    {
-      "book": "short",
-      "type": "sell",
-      "code": "6957",
-      "name": "裕慶-KY",
-      "price": 507,
-      "pnl": -6661,
-      "reason": "停損"
+      "code": "3209",
+      "name": "全科",
+      "price": 40.25,
+      "pnl": -15950,
+      "reason": "停損",
+      "date": "2026-12-14"
     }
   ],
   "equity": [
@@ -1547,6 +1508,12 @@
       "short": -16.69,
       "mid": -10.5,
       "bench": -20.34
+    },
+    {
+      "date": "2026-12-15",
+      "short": -17.63,
+      "mid": -13.17,
+      "bench": -21.41
     }
   ],
   "openEvents": {
