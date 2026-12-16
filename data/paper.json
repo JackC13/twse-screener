@@ -1,6 +1,6 @@
 {
   "startDate": "2026-10-21",
-  "lastDate": "2026-12-15",
+  "lastDate": "2026-12-16",
   "benchmark": {
     "code": "0050",
     "startClose": 108.15
@@ -69,7 +69,23 @@
           "source": "official"
         }
       ],
-      "pending": [],
+      "pending": [
+        {
+          "code": "8926",
+          "name": "台汽電",
+          "signalDate": "2026-12-16"
+        },
+        {
+          "code": "2851",
+          "name": "中再保",
+          "signalDate": "2026-12-16"
+        },
+        {
+          "code": "1795",
+          "name": "美時",
+          "signalDate": "2026-12-16"
+        }
+      ],
       "closed": [
         {
           "code": "2324",
@@ -1169,7 +1185,13 @@
           "source": "official"
         }
       ],
-      "pending": [],
+      "pending": [
+        {
+          "code": "9939",
+          "name": "宏全",
+          "signalDate": "2026-12-16"
+        }
+      ],
       "closed": [
         {
           "code": "2347",
@@ -1276,28 +1298,7 @@
       ]
     }
   },
-  "lastEvents": [
-    {
-      "book": "short",
-      "type": "sell",
-      "code": "4540",
-      "name": "全球傳動",
-      "price": 50.1,
-      "pnl": -9285.799999999988,
-      "reason": "停損",
-      "date": "2026-12-14"
-    },
-    {
-      "book": "mid",
-      "type": "sell",
-      "code": "3209",
-      "name": "全科",
-      "price": 40.25,
-      "pnl": -15950,
-      "reason": "停損",
-      "date": "2026-12-14"
-    }
-  ],
+  "lastEvents": [],
   "equity": [
     {
       "date": "2026-10-21",
@@ -1514,6 +1515,12 @@
       "short": -17.63,
       "mid": -13.17,
       "bench": -21.41
+    },
+    {
+      "date": "2026-12-16",
+      "short": -16.51,
+      "mid": -13.3,
+      "bench": -20.02
     }
   ],
   "openEvents": {
