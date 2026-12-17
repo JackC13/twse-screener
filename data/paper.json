@@ -67,25 +67,39 @@
           "shares": 1883,
           "cost": 100129.3,
           "source": "official"
-        }
-      ],
-      "pending": [
+        },
         {
           "code": "8926",
           "name": "台汽電",
-          "signalDate": "2026-12-16"
+          "signalDate": "2026-12-16",
+          "buyDate": "2026-12-17",
+          "buyPrice": 51.9,
+          "shares": 1926,
+          "cost": 100101.4,
+          "source": "realtime"
         },
         {
           "code": "2851",
           "name": "中再保",
-          "signalDate": "2026-12-16"
+          "signalDate": "2026-12-16",
+          "buyDate": "2026-12-17",
+          "buyPrice": 45.25,
+          "shares": 2209,
+          "cost": 100099.25,
+          "source": "realtime"
         },
         {
           "code": "1795",
           "name": "美時",
-          "signalDate": "2026-12-16"
+          "signalDate": "2026-12-16",
+          "buyDate": "2026-12-17",
+          "buyPrice": 153,
+          "shares": 653,
+          "cost": 100051,
+          "source": "realtime"
         }
       ],
+      "pending": [],
       "closed": [
         {
           "code": "2324",
@@ -1183,15 +1197,19 @@
           "shares": 1923,
           "cost": 100138,
           "source": "official"
-        }
-      ],
-      "pending": [
+        },
         {
           "code": "9939",
           "name": "宏全",
-          "signalDate": "2026-12-16"
+          "signalDate": "2026-12-16",
+          "buyDate": "2026-12-17",
+          "buyPrice": 123,
+          "shares": 813,
+          "cost": 100141,
+          "source": "realtime"
         }
       ],
+      "pending": [],
       "closed": [
         {
           "code": "2347",
@@ -1524,32 +1542,43 @@
     }
   ],
   "openEvents": {
-    "date": "2026-12-14",
+    "date": "2026-12-17",
     "events": [
       {
         "book": "short",
         "type": "buy",
-        "code": "1210",
-        "name": "大成",
-        "price": 53.1,
-        "shares": 1883,
-        "date": "2026-12-14"
+        "code": "8926",
+        "name": "台汽電",
+        "price": 51.9,
+        "shares": 1926,
+        "date": "2026-12-17"
+      },
+      {
+        "book": "short",
+        "type": "buy",
+        "code": "2851",
+        "name": "中再保",
+        "price": 45.25,
+        "shares": 2209,
+        "date": "2026-12-17"
+      },
+      {
+        "book": "short",
+        "type": "buy",
+        "code": "1795",
+        "name": "美時",
+        "price": 153,
+        "shares": 653,
+        "date": "2026-12-17"
       },
       {
         "book": "mid",
-        "type": "cancel",
-        "code": "2006",
-        "name": "東和鋼鐵",
-        "reason": "持股已滿",
-        "date": "2026-12-14"
-      },
-      {
-        "book": "mid",
-        "type": "cancel",
+        "type": "buy",
         "code": "9939",
         "name": "宏全",
-        "reason": "持股已滿",
-        "date": "2026-12-14"
+        "price": 123,
+        "shares": 813,
+        "date": "2026-12-17"
       }
     ]
   }
