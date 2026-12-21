@@ -77,25 +77,39 @@
           "shares": 344,
           "cost": 99902,
           "source": "official"
-        }
-      ],
-      "pending": [
+        },
         {
           "code": "4540",
           "name": "全球傳動",
-          "signalDate": "2026-12-18"
+          "signalDate": "2026-12-18",
+          "buyDate": "2026-12-21",
+          "buyPrice": 65.1,
+          "shares": 1536,
+          "cost": 100135.59999999999,
+          "source": "realtime"
         },
         {
           "code": "5388",
           "name": "中磊",
-          "signalDate": "2026-12-18"
+          "signalDate": "2026-12-18",
+          "buyDate": "2026-12-21",
+          "buyPrice": 82.3,
+          "shares": 1215,
+          "cost": 100136.5,
+          "source": "realtime"
         },
         {
           "code": "2049",
           "name": "上銀",
-          "signalDate": "2026-12-18"
+          "signalDate": "2026-12-18",
+          "buyDate": "2026-12-21",
+          "buyPrice": 350.5,
+          "shares": 285,
+          "cost": 100034.5,
+          "source": "realtime"
         }
       ],
+      "pending": [],
       "closed": [
         {
           "code": "2324",
@@ -1290,18 +1304,7 @@
           "source": "official"
         }
       ],
-      "pending": [
-        {
-          "code": "3036",
-          "name": "文曄",
-          "signalDate": "2026-12-18"
-        },
-        {
-          "code": "3022",
-          "name": "威強電",
-          "signalDate": "2026-12-18"
-        }
-      ],
+      "pending": [],
       "closed": [
         {
           "code": "2347",
@@ -1708,42 +1711,42 @@
     }
   ],
   "openEvents": {
-    "date": "2026-12-18",
+    "date": "2026-12-21",
     "events": [
       {
         "book": "short",
         "type": "buy",
-        "code": "3005",
-        "name": "神基",
-        "price": 110,
-        "shares": 909,
-        "date": "2026-12-18"
+        "code": "4540",
+        "name": "全球傳動",
+        "price": 65.1,
+        "shares": 1536,
+        "date": "2026-12-21"
       },
       {
         "book": "short",
         "type": "buy",
-        "code": "2332",
-        "name": "友訊",
-        "price": 19.1,
-        "shares": 5235,
-        "date": "2026-12-18"
+        "code": "5388",
+        "name": "中磊",
+        "price": 82.3,
+        "shares": 1215,
+        "date": "2026-12-21"
       },
       {
         "book": "short",
         "type": "buy",
-        "code": "6670",
-        "name": "復盛應用",
-        "price": 290,
-        "shares": 344,
-        "date": "2026-12-18"
+        "code": "2049",
+        "name": "上銀",
+        "price": 350.5,
+        "shares": 285,
+        "date": "2026-12-21"
       },
       {
         "book": "mid",
         "type": "cancel",
-        "code": "1416",
-        "name": "廣豐",
+        "code": "3036",
+        "name": "文曄",
         "reason": "持股已滿",
-        "date": "2026-12-18"
+        "date": "2026-12-21"
       },
       {
         "book": "mid",
@@ -1751,7 +1754,7 @@
         "code": "3022",
         "name": "威強電",
         "reason": "持股已滿",
-        "date": "2026-12-18"
+        "date": "2026-12-21"
       }
     ]
   }
