@@ -87,25 +87,29 @@
           "shares": 1215,
           "cost": 100136.5,
           "source": "official"
-        }
-      ],
-      "pending": [
+        },
         {
           "code": "6206",
           "name": "飛捷",
-          "signalDate": "2026-12-21"
+          "signalDate": "2026-12-21",
+          "buyDate": "2026-12-22",
+          "buyPrice": 129,
+          "shares": 775,
+          "cost": 100117,
+          "source": "realtime"
         },
         {
           "code": "2464",
           "name": "盟立",
-          "signalDate": "2026-12-21"
-        },
-        {
-          "code": "2451",
-          "name": "創見",
-          "signalDate": "2026-12-21"
+          "signalDate": "2026-12-21",
+          "buyDate": "2026-12-22",
+          "buyPrice": 196.5,
+          "shares": 508,
+          "cost": 99964,
+          "source": "realtime"
         }
       ],
+      "pending": [],
       "closed": [
         {
           "code": "2324",
@@ -1334,18 +1338,7 @@
           "source": "official"
         }
       ],
-      "pending": [
-        {
-          "code": "2535",
-          "name": "達欣工",
-          "signalDate": "2026-12-21"
-        },
-        {
-          "code": "2006",
-          "name": "東和鋼鐵",
-          "signalDate": "2026-12-21"
-        }
-      ],
+      "pending": [],
       "closed": [
         {
           "code": "2347",
@@ -1758,50 +1751,49 @@
     }
   ],
   "openEvents": {
-    "date": "2026-12-21",
+    "date": "2026-12-22",
     "events": [
       {
         "book": "short",
         "type": "buy",
-        "code": "4540",
-        "name": "全球傳動",
-        "price": 65.1,
-        "shares": 1536,
-        "date": "2026-12-21"
+        "code": "6206",
+        "name": "飛捷",
+        "price": 129,
+        "shares": 775,
+        "date": "2026-12-22"
       },
       {
         "book": "short",
         "type": "buy",
-        "code": "5388",
-        "name": "中磊",
-        "price": 82.3,
-        "shares": 1215,
-        "date": "2026-12-21"
+        "code": "2464",
+        "name": "盟立",
+        "price": 196.5,
+        "shares": 508,
+        "date": "2026-12-22"
       },
       {
         "book": "short",
-        "type": "buy",
-        "code": "2049",
-        "name": "上銀",
-        "price": 350.5,
-        "shares": 285,
-        "date": "2026-12-21"
+        "type": "cancel",
+        "code": "2451",
+        "name": "創見",
+        "reason": "持股已滿",
+        "date": "2026-12-22"
       },
       {
         "book": "mid",
         "type": "cancel",
-        "code": "3036",
-        "name": "文曄",
+        "code": "2535",
+        "name": "達欣工",
         "reason": "持股已滿",
-        "date": "2026-12-21"
+        "date": "2026-12-22"
       },
       {
         "book": "mid",
         "type": "cancel",
-        "code": "3022",
-        "name": "威強電",
+        "code": "2006",
+        "name": "東和鋼鐵",
         "reason": "持股已滿",
-        "date": "2026-12-21"
+        "date": "2026-12-22"
       }
     ]
   }
