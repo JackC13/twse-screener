@@ -1,6 +1,6 @@
 {
   "startDate": "2026-10-21",
-  "lastDate": "2026-12-21",
+  "lastDate": "2026-12-22",
   "benchmark": {
     "code": "0050",
     "startClose": 108.15
@@ -79,16 +79,6 @@
           "source": "official"
         },
         {
-          "code": "5388",
-          "name": "中磊",
-          "signalDate": "2026-12-18",
-          "buyDate": "2026-12-21",
-          "buyPrice": 82.3,
-          "shares": 1215,
-          "cost": 100136.5,
-          "source": "official"
-        },
-        {
           "code": "6206",
           "name": "飛捷",
           "signalDate": "2026-12-21",
@@ -96,7 +86,7 @@
           "buyPrice": 129,
           "shares": 775,
           "cost": 100117,
-          "source": "realtime"
+          "source": "official"
         },
         {
           "code": "2464",
@@ -106,10 +96,26 @@
           "buyPrice": 196.5,
           "shares": 508,
           "cost": 99964,
-          "source": "realtime"
+          "source": "official"
         }
       ],
-      "pending": [],
+      "pending": [
+        {
+          "code": "4919",
+          "name": "新唐",
+          "signalDate": "2026-12-22"
+        },
+        {
+          "code": "5269",
+          "name": "祥碩",
+          "signalDate": "2026-12-22"
+        },
+        {
+          "code": "6285",
+          "name": "啟碁",
+          "signalDate": "2026-12-22"
+        }
+      ],
       "closed": [
         {
           "code": "2324",
@@ -1232,6 +1238,23 @@
           "pnlPct": 8.49,
           "reason": "停利",
           "heldDays": 0
+        },
+        {
+          "code": "5388",
+          "name": "中磊",
+          "signalDate": "2026-12-18",
+          "buyDate": "2026-12-21",
+          "buyPrice": 82.3,
+          "shares": 1215,
+          "cost": 100136.5,
+          "source": "official",
+          "sellDate": "2026-12-22",
+          "sellPrice": 93.2,
+          "proceeds": 112738,
+          "pnl": 12601.5,
+          "pnlPct": 12.58,
+          "reason": "停利",
+          "heldDays": 1
         }
       ]
     },
@@ -1338,7 +1361,18 @@
           "source": "official"
         }
       ],
-      "pending": [],
+      "pending": [
+        {
+          "code": "3036",
+          "name": "文曄",
+          "signalDate": "2026-12-22"
+        },
+        {
+          "code": "3209",
+          "name": "全科",
+          "signalDate": "2026-12-22"
+        }
+      ],
       "closed": [
         {
           "code": "2347",
@@ -1449,62 +1483,52 @@
     {
       "book": "short",
       "type": "buy",
-      "code": "4540",
-      "name": "全球傳動",
-      "price": 65.1,
-      "shares": 1536,
-      "date": "2026-12-21"
+      "code": "6206",
+      "name": "飛捷",
+      "price": 129,
+      "shares": 775,
+      "date": "2026-12-22"
     },
     {
       "book": "short",
       "type": "buy",
+      "code": "2464",
+      "name": "盟立",
+      "price": 196.5,
+      "shares": 508,
+      "date": "2026-12-22"
+    },
+    {
+      "book": "short",
+      "type": "cancel",
+      "code": "2451",
+      "name": "創見",
+      "reason": "持股已滿",
+      "date": "2026-12-22"
+    },
+    {
+      "book": "mid",
+      "type": "cancel",
+      "code": "2535",
+      "name": "達欣工",
+      "reason": "持股已滿",
+      "date": "2026-12-22"
+    },
+    {
+      "book": "mid",
+      "type": "cancel",
+      "code": "2006",
+      "name": "東和鋼鐵",
+      "reason": "持股已滿",
+      "date": "2026-12-22"
+    },
+    {
+      "book": "short",
+      "type": "sell",
       "code": "5388",
       "name": "中磊",
-      "price": 82.3,
-      "shares": 1215,
-      "date": "2026-12-21"
-    },
-    {
-      "book": "short",
-      "type": "buy",
-      "code": "2049",
-      "name": "上銀",
-      "price": 350.5,
-      "shares": 285,
-      "date": "2026-12-21"
-    },
-    {
-      "book": "mid",
-      "type": "cancel",
-      "code": "3036",
-      "name": "文曄",
-      "reason": "持股已滿",
-      "date": "2026-12-21"
-    },
-    {
-      "book": "mid",
-      "type": "cancel",
-      "code": "3022",
-      "name": "威強電",
-      "reason": "持股已滿",
-      "date": "2026-12-21"
-    },
-    {
-      "book": "short",
-      "type": "sell",
-      "code": "3005",
-      "name": "神基",
-      "price": 121,
-      "pnl": 9372,
-      "reason": "停利"
-    },
-    {
-      "book": "short",
-      "type": "sell",
-      "code": "2049",
-      "name": "上銀",
-      "price": 382.5,
-      "pnl": 8496,
+      "price": 93.2,
+      "pnl": 12601.5,
       "reason": "停利"
     }
   ],
@@ -1748,6 +1772,12 @@
       "short": -9.73,
       "mid": -7.76,
       "bench": -13.87
+    },
+    {
+      "date": "2026-12-22",
+      "short": -8.5,
+      "mid": -8.13,
+      "bench": -16.37
     }
   ],
   "openEvents": {
