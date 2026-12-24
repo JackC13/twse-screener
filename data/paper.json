@@ -1,6 +1,6 @@
 {
   "startDate": "2026-10-21",
-  "lastDate": "2026-12-23",
+  "lastDate": "2026-12-24",
   "benchmark": {
     "code": "0050",
     "startClose": 108.15
@@ -76,7 +76,7 @@
           "buyPrice": 1455,
           "shares": 68,
           "cost": 99080,
-          "source": "realtime"
+          "source": "official"
         },
         {
           "code": "3023",
@@ -86,7 +86,7 @@
           "buyPrice": 315.5,
           "shares": 316,
           "cost": 99840,
-          "source": "realtime"
+          "source": "official"
         },
         {
           "code": "2451",
@@ -96,10 +96,26 @@
           "buyPrice": 292,
           "shares": 342,
           "cost": 100006,
-          "source": "realtime"
+          "source": "official"
         }
       ],
-      "pending": [],
+      "pending": [
+        {
+          "code": "6472",
+          "name": "保瑞",
+          "signalDate": "2026-12-24"
+        },
+        {
+          "code": "1402",
+          "name": "遠東新",
+          "signalDate": "2026-12-24"
+        },
+        {
+          "code": "5269",
+          "name": "祥碩",
+          "signalDate": "2026-12-24"
+        }
+      ],
       "closed": [
         {
           "code": "2324",
@@ -1413,7 +1429,18 @@
           "source": "official"
         }
       ],
-      "pending": [],
+      "pending": [
+        {
+          "code": "3209",
+          "name": "全科",
+          "signalDate": "2026-12-24"
+        },
+        {
+          "code": "3706",
+          "name": "神達",
+          "signalDate": "2026-12-24"
+        }
+      ],
       "closed": [
         {
           "code": "2347",
@@ -1524,27 +1551,29 @@
     {
       "book": "short",
       "type": "buy",
-      "code": "4919",
-      "name": "新唐",
-      "price": 125,
-      "shares": 800,
-      "date": "2026-12-23"
+      "code": "6446",
+      "name": "藥華藥",
+      "price": 1455,
+      "shares": 68,
+      "date": "2026-12-24"
     },
     {
       "book": "short",
-      "type": "cancel",
-      "code": "5269",
-      "name": "祥碩",
-      "reason": "持股已滿",
-      "date": "2026-12-23"
+      "type": "buy",
+      "code": "3023",
+      "name": "信邦",
+      "price": 315.5,
+      "shares": 316,
+      "date": "2026-12-24"
     },
     {
       "book": "short",
-      "type": "cancel",
-      "code": "6285",
-      "name": "啟碁",
-      "reason": "持股已滿",
-      "date": "2026-12-23"
+      "type": "buy",
+      "code": "2451",
+      "name": "創見",
+      "price": 292,
+      "shares": 342,
+      "date": "2026-12-24"
     },
     {
       "book": "mid",
@@ -1552,51 +1581,15 @@
       "code": "3036",
       "name": "文曄",
       "reason": "持股已滿",
-      "date": "2026-12-23"
+      "date": "2026-12-24"
     },
     {
       "book": "mid",
       "type": "cancel",
-      "code": "3209",
-      "name": "全科",
+      "code": "3706",
+      "name": "神達",
       "reason": "持股已滿",
-      "date": "2026-12-23"
-    },
-    {
-      "book": "short",
-      "type": "sell",
-      "code": "2030",
-      "name": "彰源",
-      "price": 24.5,
-      "pnl": -2575,
-      "reason": "到期"
-    },
-    {
-      "book": "short",
-      "type": "sell",
-      "code": "8926",
-      "name": "台汽電",
-      "price": 56.3,
-      "pnl": 7853.399999999994,
-      "reason": "停利"
-    },
-    {
-      "book": "short",
-      "type": "sell",
-      "code": "2464",
-      "name": "盟立",
-      "price": 176,
-      "pnl": -10951,
-      "reason": "停損"
-    },
-    {
-      "book": "short",
-      "type": "sell",
-      "code": "4919",
-      "name": "新唐",
-      "price": 117.5,
-      "pnl": -6557,
-      "reason": "停損"
+      "date": "2026-12-24"
     }
   ],
   "equity": [
@@ -1851,6 +1844,12 @@
       "short": -10.9,
       "mid": -9.06,
       "bench": -19.51
+    },
+    {
+      "date": "2026-12-24",
+      "short": -11.1,
+      "mid": -8.98,
+      "bench": -17.48
     }
   ],
   "openEvents": {
