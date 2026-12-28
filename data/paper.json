@@ -97,25 +97,19 @@
           "shares": 342,
           "cost": 100006,
           "source": "official"
-        }
-      ],
-      "pending": [
+        },
         {
           "code": "6472",
           "name": "保瑞",
-          "signalDate": "2026-12-24"
-        },
-        {
-          "code": "1402",
-          "name": "遠東新",
-          "signalDate": "2026-12-24"
-        },
-        {
-          "code": "5269",
-          "name": "祥碩",
-          "signalDate": "2026-12-24"
+          "signalDate": "2026-12-24",
+          "buyDate": "2026-12-28",
+          "buyPrice": 381.5,
+          "shares": 262,
+          "cost": 100095,
+          "source": "realtime"
         }
       ],
+      "pending": [],
       "closed": [
         {
           "code": "2324",
@@ -1429,18 +1423,7 @@
           "source": "official"
         }
       ],
-      "pending": [
-        {
-          "code": "3209",
-          "name": "全科",
-          "signalDate": "2026-12-24"
-        },
-        {
-          "code": "3706",
-          "name": "神達",
-          "signalDate": "2026-12-24"
-        }
-      ],
+      "pending": [],
       "closed": [
         {
           "code": "2347",
@@ -1853,42 +1836,40 @@
     }
   ],
   "openEvents": {
-    "date": "2026-12-24",
+    "date": "2026-12-28",
     "events": [
       {
         "book": "short",
         "type": "buy",
-        "code": "6446",
-        "name": "藥華藥",
-        "price": 1455,
-        "shares": 68,
-        "date": "2026-12-24"
+        "code": "6472",
+        "name": "保瑞",
+        "price": 381.5,
+        "shares": 262,
+        "date": "2026-12-28"
       },
       {
         "book": "short",
-        "type": "buy",
-        "code": "3023",
-        "name": "信邦",
-        "price": 315.5,
-        "shares": 316,
-        "date": "2026-12-24"
+        "type": "cancel",
+        "code": "1402",
+        "name": "遠東新",
+        "reason": "持股已滿",
+        "date": "2026-12-28"
       },
       {
         "book": "short",
-        "type": "buy",
-        "code": "2451",
-        "name": "創見",
-        "price": 292,
-        "shares": 342,
-        "date": "2026-12-24"
+        "type": "cancel",
+        "code": "5269",
+        "name": "祥碩",
+        "reason": "持股已滿",
+        "date": "2026-12-28"
       },
       {
         "book": "mid",
         "type": "cancel",
-        "code": "3036",
-        "name": "文曄",
+        "code": "3209",
+        "name": "全科",
         "reason": "持股已滿",
-        "date": "2026-12-24"
+        "date": "2026-12-28"
       },
       {
         "book": "mid",
@@ -1896,7 +1877,7 @@
         "code": "3706",
         "name": "神達",
         "reason": "持股已滿",
-        "date": "2026-12-24"
+        "date": "2026-12-28"
       }
     ]
   }
