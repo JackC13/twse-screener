@@ -87,25 +87,29 @@
           "shares": 262,
           "cost": 100095,
           "source": "official"
-        }
-      ],
-      "pending": [
+        },
         {
           "code": "3702",
           "name": "大聯大",
-          "signalDate": "2026-12-28"
+          "signalDate": "2026-12-28",
+          "buyDate": "2026-12-29",
+          "buyPrice": 94.6,
+          "shares": 1057,
+          "cost": 100134.2,
+          "source": "realtime"
         },
         {
           "code": "2385",
           "name": "群光",
-          "signalDate": "2026-12-28"
-        },
-        {
-          "code": "4938",
-          "name": "和碩",
-          "signalDate": "2026-12-28"
+          "signalDate": "2026-12-28",
+          "buyDate": "2026-12-29",
+          "buyPrice": 100,
+          "shares": 1000,
+          "cost": 100142,
+          "source": "realtime"
         }
       ],
+      "pending": [],
       "closed": [
         {
           "code": "2324",
@@ -1453,18 +1457,7 @@
           "source": "official"
         }
       ],
-      "pending": [
-        {
-          "code": "2006",
-          "name": "東和鋼鐵",
-          "signalDate": "2026-12-28"
-        },
-        {
-          "code": "6605",
-          "name": "帝寶",
-          "signalDate": "2026-12-28"
-        }
-      ],
+      "pending": [],
       "closed": [
         {
           "code": "2347",
@@ -1899,48 +1892,49 @@
     }
   ],
   "openEvents": {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "events": [
       {
         "book": "short",
         "type": "buy",
-        "code": "6472",
-        "name": "保瑞",
-        "price": 381.5,
-        "shares": 262,
-        "date": "2026-12-28"
+        "code": "3702",
+        "name": "大聯大",
+        "price": 94.6,
+        "shares": 1057,
+        "date": "2026-12-29"
+      },
+      {
+        "book": "short",
+        "type": "buy",
+        "code": "2385",
+        "name": "群光",
+        "price": 100,
+        "shares": 1000,
+        "date": "2026-12-29"
       },
       {
         "book": "short",
         "type": "cancel",
-        "code": "1402",
-        "name": "遠東新",
+        "code": "4938",
+        "name": "和碩",
         "reason": "持股已滿",
-        "date": "2026-12-28"
-      },
-      {
-        "book": "short",
-        "type": "cancel",
-        "code": "5269",
-        "name": "祥碩",
-        "reason": "持股已滿",
-        "date": "2026-12-28"
+        "date": "2026-12-29"
       },
       {
         "book": "mid",
         "type": "cancel",
-        "code": "3209",
-        "name": "全科",
+        "code": "2006",
+        "name": "東和鋼鐵",
         "reason": "持股已滿",
-        "date": "2026-12-28"
+        "date": "2026-12-29"
       },
       {
         "book": "mid",
         "type": "cancel",
-        "code": "3706",
-        "name": "神達",
+        "code": "6605",
+        "name": "帝寶",
         "reason": "持股已滿",
-        "date": "2026-12-28"
+        "date": "2026-12-29"
       }
     ]
   }
