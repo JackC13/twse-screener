@@ -1,6 +1,6 @@
 {
   "startDate": "2026-10-21",
-  "lastDate": "2026-12-30",
+  "lastDate": "2026-12-31",
   "benchmark": {
     "code": "0050",
     "startClose": 108.15
@@ -96,7 +96,7 @@
           "buyPrice": 30.5,
           "shares": 3278,
           "cost": 100121,
-          "source": "realtime"
+          "source": "official"
         },
         {
           "code": "6579",
@@ -106,10 +106,26 @@
           "buyPrice": 171.5,
           "shares": 583,
           "cost": 100126.5,
-          "source": "realtime"
+          "source": "official"
         }
       ],
-      "pending": [],
+      "pending": [
+        {
+          "code": "1609",
+          "name": "大亞",
+          "signalDate": "2026-12-31"
+        },
+        {
+          "code": "6139",
+          "name": "亞翔",
+          "signalDate": "2026-12-31"
+        },
+        {
+          "code": "1605",
+          "name": "華新",
+          "signalDate": "2026-12-31"
+        }
+      ],
       "closed": [
         {
           "code": "2324",
@@ -1525,7 +1541,18 @@
           "source": "official"
         }
       ],
-      "pending": [],
+      "pending": [
+        {
+          "code": "3209",
+          "name": "全科",
+          "signalDate": "2026-12-31"
+        },
+        {
+          "code": "3706",
+          "name": "神達",
+          "signalDate": "2026-12-31"
+        }
+      ],
       "closed": [
         {
           "code": "2347",
@@ -1636,28 +1663,28 @@
     {
       "book": "short",
       "type": "buy",
-      "code": "4938",
-      "name": "和碩",
-      "price": 93.3,
-      "shares": 1071,
-      "date": "2026-12-30"
+      "code": "2353",
+      "name": "宏碁",
+      "price": 30.5,
+      "shares": 3278,
+      "date": "2026-12-31"
     },
     {
       "book": "short",
       "type": "buy",
-      "code": "2033",
-      "name": "佳大",
-      "price": 91.2,
-      "shares": 1096,
-      "date": "2026-12-30"
+      "code": "6579",
+      "name": "研揚",
+      "price": 171.5,
+      "shares": 583,
+      "date": "2026-12-31"
     },
     {
       "book": "short",
       "type": "cancel",
-      "code": "1513",
-      "name": "中興電",
+      "code": "2609",
+      "name": "陽明",
       "reason": "持股已滿",
-      "date": "2026-12-30"
+      "date": "2026-12-31"
     },
     {
       "book": "mid",
@@ -1665,7 +1692,7 @@
       "code": "3209",
       "name": "全科",
       "reason": "持股已滿",
-      "date": "2026-12-30"
+      "date": "2026-12-31"
     },
     {
       "book": "mid",
@@ -1673,25 +1700,7 @@
       "code": "3706",
       "name": "神達",
       "reason": "持股已滿",
-      "date": "2026-12-30"
-    },
-    {
-      "book": "short",
-      "type": "sell",
-      "code": "3702",
-      "name": "大聯大",
-      "price": 88.6,
-      "pnl": -6897,
-      "reason": "停損"
-    },
-    {
-      "book": "short",
-      "type": "sell",
-      "code": "2033",
-      "name": "佳大",
-      "price": 79.2,
-      "pnl": -13677,
-      "reason": "停損"
+      "date": "2026-12-31"
     }
   ],
   "equity": [
@@ -1970,6 +1979,12 @@
       "short": -12.91,
       "mid": -8.01,
       "bench": -15.4
+    },
+    {
+      "date": "2026-12-31",
+      "short": -12.71,
+      "mid": -8.1,
+      "bench": -15.95
     }
   ],
   "openEvents": {
